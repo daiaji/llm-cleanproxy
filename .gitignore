@@ -1,0 +1,21 @@
+# Build artifacts
+/llm-cleanproxy
+/dist/
+*.exe
+*.test
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local runtime data and configs
+/backups/
+/config.json
+/reports/
+report-*.json
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,15 @@
+{
+  "gateway_tags": ["think", "thinking", "thought", "bash", "parameter", "seeing", "brainstorm", "topic", "thing"],
+  "block_tags": ["think", "thinking", "thought"],
+  "cleaner_tags": ["thinking", "think", "bash", "seeing", "brainstorm", "thing"],
+  "wrapper_names": ["analysis", "summary", "thought", "topic", "parameter"],
+  "default_excludes": [
+    "**/-repo-提示词工作/*.jsonl",
+    "**/-repo-提示词/*.jsonl",
+    "**/-repo-Liyuan/*.jsonl",
+    "**/-repo-dsh-infinite-gen-n/*.jsonl",
+    "**/-repo-chain-dsh/*.jsonl",
+    "**/-repo-提示词测试-experiment/*.jsonl",
+    "**/-tmp/2026-12-0[3-6]T*.jsonl"
+  ]
+}
